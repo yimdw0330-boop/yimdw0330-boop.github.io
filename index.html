@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>임대웅 수학 | 분당 수내동 중고등 수학</title>
+<meta name="claude:search" content="수학 선생님의 개인 브랜드 홈페이지 시안. 어두운 청록 배경의 큰 첫 화면에 선생님 사진 자리, 누르면 수업 방식과 예시 문제가 열리는 여섯 가지 막히는 이유 카드, 오답노트·개념테스트 사진, 첨삭 예시 이미지, 5단계 풀이 점검을 소개하고 맨 아래에 작은 문의 번호가 있는 한 페이지 사이트.">
+<link rel="canonical" href="https://yimdw0330-boop.github.io/">
+<meta name="description" content="분당 수내동 중고등 수학. 답이 아니라 풀이를 봅니다. 결손 진단, 직접 첨삭, 재풀이까지 임대웅 수학.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&family=Noto+Sans+KR:wght@400;500;700;900&family=STIX+Two+Text:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e3b37;--deep:#082a27;--ivory:#f5f0e6;--coral:#ff9a6c;--ink:#14302d;--line:#ffffff26}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--ivory);color:var(--ink);font:17px/1.7 'Noto Sans KR','Malgun Gothic',sans-serif;word-break:keep-all;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p{margin:0}
+.w{max-width:1200px;margin:auto;padding:0 28px}
+nav{position:sticky;top:0;z-index:9;background:#082a27ee;backdrop-filter:blur(8px);color:var(--ivory)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+nav b{font-weight:900;font-size:19px}
+nav .l{display:flex;gap:26px;font-size:14px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 26px;border-radius:999px;background:var(--coral);color:#2a1308;font-weight:700;font-size:16px}
+.btn.o{background:none;color:inherit;border:1.5px solid currentColor}
+.hero{background:radial-gradient(1200px 600px at 85% 20%,#1b6a63 0,transparent 60%),var(--bg);color:var(--ivory);overflow:hidden}
+.hero .top{display:grid;grid-template-columns:1.05fr .95fr;grid-template-areas:"q p" "go p";align-content:center;column-gap:56px;min-height:min(calc(100svh - 64px),760px);padding-top:40px;padding-bottom:40px}
+.q0{grid-area:q;align-self:end}.paper{grid-area:p;align-self:center}.go{grid-area:go;align-self:start;margin-top:30px}
+.go p{font-size:clamp(18px,2vw,24px);margin-bottom:18px}.go em{font-style:normal;color:var(--coral)}
+.paper{position:relative;margin:0;background:#fffdf7;color:#14302d;border-radius:18px;padding:34px 36px 78px;font-family:'Nanum Pen Script',cursive;font-size:clamp(31px,3.6vw,48px);line-height:1.75;transform:rotate(-2deg);box-shadow:0 26px 60px #0008}
+.paper .ans{position:relative;width:max-content}.ans svg{position:absolute;left:-22px;top:-.02em;width:170%;height:100%;overflow:visible}
+.ans path{fill:none;stroke:#d93a2b;stroke-width:3.5;stroke-linecap:round;stroke-dasharray:1;animation:pen .9s .7s both ease-out}
+.paper .red{position:absolute;right:22px;bottom:20px;color:#d93a2b;transform:rotate(-5deg);animation:note .5s 1.7s both}
+.paper figcaption{position:absolute;right:16px;top:12px;font:12px/1.4 'Noto Sans KR',sans-serif;color:#7b8b86}
+.about{align-self:center;padding:28px 0}.hero .me .about .sub{margin:0}
+.cv,.won{list-style:none;margin:24px 0 0;padding:0}
+.cv li{font-size:clamp(20px,2.2vw,28px);font-weight:900;letter-spacing:-.03em;line-height:1.5}
+.won{border-top:1px solid var(--line);padding-top:16px;margin-top:18px}
+.won li{position:relative;padding:4px 0 4px 24px;font-size:16px;color:#d4e3dc}
+.won li:before{content:"✓";position:absolute;left:0;color:var(--coral);font-weight:700}
+.yt{display:flex;align-items:center;gap:14px;margin-top:22px;padding:14px 18px;border:1px solid var(--line);border-radius:16px;color:inherit;text-decoration:none;font-size:14px;line-height:1.5;color:#d4e3dc}
+.yt:hover{border-color:var(--coral)}.yt i{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--coral);color:#2a1308;font-style:normal}
+.yt b{display:block;font-size:17px;color:var(--ivory)}
+@keyframes pen{from{stroke-dashoffset:1;opacity:0}1%{opacity:1}to{stroke-dashoffset:0}}
+@keyframes note{from{opacity:0;translate:0 10px}}
+@media(prefers-reduced-motion:reduce){.ans path,.paper .red{animation:none}}
+.hero .me{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:56px;align-items:end}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:5px 16px;font-size:14px;color:#d9e6df;margin-bottom:26px}
+h1{font-size:clamp(46px,7.4vw,104px);line-height:1.08;letter-spacing:-.05em;font-weight:900}
+h1 em{font-style:normal;color:var(--coral)}
+.sub{font-size:clamp(18px,1.8vw,23px);color:#d4e3dc;margin:28px 0 34px;max-width:560px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;padding-bottom:64px}
+.photo{position:relative;align-self:end;aspect-ratio:4/5;border-radius:999px 999px 0 0;background:linear-gradient(#1b6a63,#0b322e);overflow:hidden;border:1px solid var(--line);border-bottom:0}
+.photo img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.photo .ph{position:absolute;inset:0;display:grid;place-content:center;text-align:center;color:#b9d2c8;font-size:15px;gap:6px}
+.photo .ph b{font-size:92px;font-weight:900;color:#ffffff30;line-height:1}
+.name{z-index:2;position:absolute;left:0;right:0;bottom:0;padding:60px 20px 20px;background:linear-gradient(transparent,#082a27ee);text-align:center;font-weight:700}
+.name small{display:block;font-weight:400;color:#c6d9d0;font-size:13px}
+.band{background:var(--coral);color:#2a1308;padding:22px 0;font-weight:900;font-size:clamp(18px,2.4vw,28px);letter-spacing:-.03em;white-space:nowrap;overflow:hidden}
+.band span{display:inline-block;padding-right:48px}
+sec{display:block}
+.s{padding:clamp(70px,10vw,130px) 0}
+.k{font-size:15px;font-weight:700;color:#b4573a;margin-bottom:14px}
+h2{font-size:clamp(32px,4.6vw,60px);line-height:1.2;letter-spacing:-.045em;font-weight:900;margin-bottom:26px}
+.lead{font-size:19px;max-width:640px;color:#3b5753}
+.six{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:48px}
+.card{display:flex;flex-direction:column;align-items:flex-start;text-align:left;font:inherit;color:inherit;cursor:pointer;background:#fffdf7;border-radius:22px;padding:28px;border:1px solid #e4dfd0;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--coral);transform:translateY(-3px)}
+.card em{font-style:normal;font-weight:700;font-size:14.5px;color:#a8492b;margin-top:auto;padding-top:18px}
+.six i{font-style:normal;display:block;font-weight:900;font-size:44px;color:var(--coral);line-height:1;margin-bottom:14px}
+.card strong{display:block;line-height:1.4;font-size:21px;letter-spacing:-.03em;margin-bottom:8px}
+.card span{font-size:15px;color:#566e6a}
+dialog{width:min(1040px,calc(100vw - 32px));max-height:calc(100dvh - 32px);padding:0;border:0;border-radius:24px;background:#fffdf7;color:var(--ink);overflow:auto;overscroll-behavior:contain}
+dialog::backdrop{background:#082a27cc}
+.bar{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fffdf7;border-bottom:1px solid #ece7d9;padding:10px 14px 10px 32px;font-size:15px;font-weight:700;color:#a8492b}
+.bar button,.pn button{font:inherit;font-size:15px;font-weight:700;cursor:pointer;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #cfd6c8;background:none;color:var(--ink)}
+.detail{padding:28px 32px 8px}
+.detail[hidden]{display:none}
+.detail h3{font-size:clamp(25px,3vw,34px);line-height:1.3;letter-spacing:-.04em;margin-bottom:22px}
+.detail .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:start}
+.detail h4{margin:22px 0 6px;font-size:18px}
+.detail h4:first-child{margin-top:0}
+.detail p{font-size:16px;color:#3b5753}
+.detail ol{margin:6px 0 0;padding-left:22px;font-size:16px;color:#3b5753}
+.detail li{margin-bottom:6px}
+.say{margin:8px 0 0;padding:0;list-style:none}
+.say li{background:#eef0e3;border-radius:12px;padding:9px 14px;font-size:15.5px;color:var(--ink)}
+.detail figure{margin:0}
+.detail figure img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid #e4dfd0}
+.detail figcaption{font-size:14px;color:#566e6a;margin-top:10px}
+.ratio{display:flex;border-radius:14px;overflow:hidden;font-weight:700;color:var(--ivory);margin-top:10px}
+.ratio b{flex:4;background:var(--bg);padding:12px 16px}.ratio i{flex:1;font-style:normal;background:var(--coral);color:#2a1308;padding:12px 8px;text-align:center;white-space:nowrap}
+.timer{background:var(--bg);color:var(--ivory);border-radius:20px;padding:34px 26px;text-align:center}
+.timer b{display:block;font-size:clamp(50px,7vw,76px);font-weight:900;line-height:1.1;letter-spacing:-.04em}
+.timer div{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:22px 0 12px}
+.timer div span{background:var(--coral);color:#2a1308;border-radius:8px;padding:10px 0;font-weight:700;font-size:15px}
+.timer p{color:#d4e3dc;font-size:15px}
+.m{font-family:'STIX Two Text','Cambria Math',Cambria,Georgia,'Noto Sans KR',serif;font-size:1.08em;white-space:nowrap}
+.ex{background:#f5f0e6;border-radius:18px;padding:22px}
+.detail .ex p{color:var(--ink);font-size:15.5px}
+.q{background:#fff;border-radius:12px;padding:16px 18px}
+*+.q{margin-top:22px}
+.q small,.log small{display:block;font-weight:700;font-size:13px;color:#a8492b;margin-bottom:4px}
+.detail .q p{font-size:17px;font-weight:500;line-height:1.75}
+.detail .q .gn{margin-top:8px;font-size:16px;font-weight:400}
+mark{background:#ffd3bd;color:inherit;padding:1px 4px;border-radius:4px}
+.ex em{font-style:normal;font-weight:700;color:#a8492b}
+.detail .st{list-style:none;padding:0;margin:14px 0 0;color:var(--ink)}
+.st li{padding:9px 0;border-bottom:1px solid #ddd6c4;font-size:15.5px;margin:0}
+.st li:last-child{border:0}.st b{display:block;font-size:13.5px;color:#3f625c}
+.sv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:center;margin-top:14px}
+.sv svg{width:100%;height:auto;background:#fff;border-radius:12px}
+.sv text{font:600 13px 'Noto Sans KR',sans-serif;fill:#14302d}.sv .lb{fill:#a8492b}
+.ax{stroke:#8fa39c;stroke-width:1.5;fill:none}.dim{stroke:#b9c6bf;stroke-width:3;fill:none}.hot{stroke:#e0703c;stroke-width:4;fill:none;stroke-linecap:round}.dash{stroke:#0e3b37;stroke-width:1.5;stroke-dasharray:5 5}.dot{fill:#0e3b37}
+.vs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:12px}
+.vs>div{background:#fff;border-radius:12px;padding:14px 16px;border-top:4px solid #b9c6bf}
+.vs>.ok{border-color:var(--bg)}.vs>.no{border-color:var(--coral)}
+.vs b,.nt b{display:block;font-size:14px;margin-bottom:6px}.vs small{font-size:13.5px;color:#a8492b}
+.mess{position:relative;height:112px;color:#5b6b67!important}
+.mess span{position:absolute;white-space:nowrap;font-size:15px}
+.mess span:nth-child(1){left:0;top:0;transform:rotate(-7deg)}.mess span:nth-child(2){left:52%;top:42px;transform:rotate(9deg);font-size:19px}.mess span:nth-child(3){left:6%;top:56px;transform:rotate(-12deg);font-size:13px}.mess span:nth-child(4){left:42%;top:82px;transform:rotate(5deg)}.mess span:nth-child(5){left:30%;top:32px;transform:rotate(-4deg);font-size:12px;text-decoration:line-through}
+.detail .cap{font-size:14px!important;color:#566e6a!important;margin-top:12px}
+.detail .cond{list-style:none;counter-reset:c;padding:0;margin:10px 0 0;color:var(--ink)}
+.cond li{counter-increment:c;position:relative;background:#fff;border-radius:12px;padding:12px 16px 12px 54px;margin-bottom:8px;border:2px solid transparent}
+.cond li:before{content:counter(c);position:absolute;left:14px;top:14px;width:28px;height:28px;border-radius:50%;background:var(--bg);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px}
+.cond b{display:block;font-size:15px}.cond li>span:not(.m){display:inline-block;margin-left:14px;color:#3f625c;font-size:15px}
+.cond .miss{border-color:var(--coral)}.cond i{display:block;font-style:normal;font-weight:700;font-size:13.5px;color:#a8492b}
+.tr{margin:12px 0 10px}.tr dt{font-weight:700;margin-top:12px}.tr dd{margin:6px 0 0;background:#eef0e3;border-radius:10px;padding:8px 14px;font-size:15px}
+.timer svg{width:min(210px,70%);height:auto;display:block;margin:auto}.timer text{font:900 40px 'Noto Sans KR',sans-serif;fill:#f5f0e6;text-anchor:middle}.timer .s{font-size:17px;font-weight:500}
+.log{margin-top:16px;background:#fff;border-radius:12px;padding:16px 18px}
+.log div{display:grid;grid-template-columns:34px 1fr 44px;gap:10px;align-items:center;font-size:14.5px;margin:7px 0}
+.log i{display:block;height:14px;border-radius:7px;background:#9db8ae}.log b{text-align:right}.log .slow i{background:#e0703c}.log .slow{font-weight:700;color:#a8492b}
+.log p{margin-top:10px}
+blockquote{margin:14px 0 0;background:var(--bg);color:var(--ivory);border-radius:14px;padding:16px 20px;font-size:16px}
+.nt{background:#fff;border-radius:12px;margin-top:12px;overflow:hidden}
+.nt section{padding:14px 18px;border-bottom:1px solid #e8e2d2;display:grid;grid-template-columns:84px minmax(0,1fr);column-gap:12px}
+.nt section p{grid-column:2}.nt b{grid-row:1/9;margin:2px 0 0}.nt .no{color:#a8492b}.detail .nt .no p{color:#a8492b;text-decoration:line-through;text-decoration-thickness:1.5px}
+.nt .ok{background:#eef0e3}.nt .chk{background:var(--bg);color:var(--ivory);border:0}.detail .nt .chk p{color:var(--ivory)}
+.pn{display:flex;justify-content:space-between;gap:12px;padding:20px 32px 28px}
+.dark{background:var(--deep);color:var(--ivory)}
+.dark .k{color:var(--coral)}.dark .lead{color:#c6d9d0}
+.cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:44px}
+.cases figure{margin:0;background:#fffdf7;color:var(--ink);border-radius:22px;overflow:hidden}
+.cases .im{display:block;width:100%;border:0;font:inherit;cursor:zoom-in;position:relative;background:#dfe0d4;padding:18px}
+.cases .im span{position:absolute;right:12px;bottom:12px;background:var(--deep);color:var(--ivory);border-radius:999px;padding:4px 14px;font-size:14px}
+#zoom{width:min(1000px,calc(100vw - 24px))}
+#zoom img{display:block;width:100%;height:auto}
+.cases img{width:100%;height:min(60vw,460px);object-fit:contain;display:block}
+.cases figcaption{padding:22px 26px}
+.cases h3{font-size:20px;margin-bottom:6px}.cases p{font-size:15px;color:#566e6a}
+.demo{margin-top:72px}.demo .dh{font-size:clamp(25px,3vw,34px);line-height:1.3;letter-spacing:-.04em;margin-bottom:10px}.demo .cases{margin-top:28px}.demo figure{border:1px solid #e4dfd0}.demo .im{padding:0}.demo .cases img{height:auto}
+html:has(dialog[open]){overflow:hidden}
+#zoom[open]{height:fit-content;max-height:calc(100dvh - 16px);width:min(1000px,calc(100vw - 16px))}
+#zoom .bar{left:0}
+#zoom img{width:100%;height:auto;max-height:calc(100dvh - 90px);object-fit:contain;margin:0 auto;cursor:zoom-in}
+#zoom.big[open]{height:calc(100dvh - 16px)}
+#zoom.big img{width:250%;max-width:none;max-height:none;margin:0;cursor:zoom-out}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:48px;counter-reset:s}
+.steps div{padding:26px 22px 8px 0;border-top:3px solid var(--bg);position:relative}
+.steps b{display:block;font-size:20px;margin-bottom:6px;letter-spacing:-.03em}
+.steps b:before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--bg);color:var(--ivory);font-size:15px;margin-right:10px}
+.steps p{font-size:14.5px;color:#566e6a}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px}
+.two article{border-radius:26px;padding:36px;background:#0e3b37;color:var(--ivory)}
+.two h3{font-size:26px;margin-bottom:10px;letter-spacing:-.04em}
+.two p{color:#d1e2da;font-size:16px}
+.two{align-items:start}
+.two ul{list-style:none;padding:0;margin:20px 0 0}
+.two .key{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.two .key li{border:1px solid var(--line);border-radius:999px;padding:8px 6px;font-size:16px;font-weight:700;text-align:center}
+.two details{margin-top:22px;border-top:1px solid var(--line)}
+.two summary{cursor:pointer;padding:14px 0 0;font-size:15px;font-weight:700;color:var(--coral);min-height:44px}
+.two .all{margin-top:8px}
+.two .all li{padding:4px 0 4px 14px;position:relative;font-size:15px;color:#d1e2da;line-height:1.55}
+.two .all li:before{content:"·";position:absolute;left:2px}
+.path{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:30px}
+.path li{position:relative;display:flex}
+.path li+li:before{content:"→";position:absolute;left:-27px;top:50%;transform:translateY(-50%);font-size:22px;font-weight:900;color:#b4573a}
+.path button{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;font:inherit;color:inherit;cursor:pointer;background:#fffdf7;border:1px solid #e4dfd0;border-radius:18px;padding:22px 8px}
+.path button:hover{border-color:var(--coral)}
+.path i{font-style:normal;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--bg);color:var(--ivory);font-size:15px;font-weight:700}
+.path b{font-size:18px}.path span{font-size:13px;color:#566e6a}.path em{font-style:normal;font-size:13px;font-weight:700;color:#a8492b;margin-top:auto;padding-top:6px}
+.loop{margin-top:16px;text-align:center;font-size:14px;color:#566e6a}
+.send{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:44px;align-items:center;margin-top:56px;border-top:1px solid #d3d6c4;padding-top:40px}
+.send h3{font-size:26px;letter-spacing:-.03em;margin-bottom:16px}
+.send ol{margin:0;padding:0;list-style:none;counter-reset:m}
+.send li{counter-increment:m;position:relative;padding:0 0 18px 46px;font-size:16px;color:#3b5753}
+.send li b{display:block;color:var(--ink);font-size:17px}
+.send li:before{content:counter(m);position:absolute;left:0;top:2px;width:30px;height:30px;border-radius:50%;background:var(--bg);color:var(--ivory);display:grid;place-items:center;font-size:14px;font-weight:700}
+.send li+li:after{content:"";position:absolute;left:14px;top:-16px;height:16px;border-left:2px solid #b4573a}
+.msg{margin:0;background:#fffdf7;border:1px solid #e4dfd0;border-radius:22px;padding:18px}
+.msg figcaption{font-size:12.5px;color:#566e6a;margin-top:10px}.msg h3{font-size:16px;margin:0;color:var(--ink)}
+.msg .im{display:block;position:relative;width:100%;padding:0;border:0;border-radius:12px;overflow:hidden;cursor:zoom-in;background:#b9cbd8}
+.msg .im img{display:block;width:100%;height:440px;object-fit:cover;object-position:top}
+.msg .im span{position:absolute;left:0;right:0;bottom:0;padding:34px 0 10px;background:linear-gradient(transparent,#082a27e6);color:var(--ivory);font:700 14px/1.4 'Noto Sans KR',sans-serif}
+#zoom img[src*="sample-report"]{max-width:620px;margin:auto}
+@media(max-width:760px){.send{grid-template-columns:1fr;gap:12px}}
+#home{width:min(560px,calc(100vw - 32px))}
+.hs ul{margin:6px 0 0;padding-left:20px;color:#3b5753}
+.ask{margin:14px 0 0}.ask a{color:inherit;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:6px 2px}
+footer{background:var(--deep);color:#a9c0b7;padding:34px 0 40px;font-size:13px}
+@media(max-width:860px){
+nav .l a:not(.btn){display:none}
+.hero .top{grid-template-columns:minmax(0,1fr);grid-template-areas:"q" "p" "go";min-height:0;padding-top:30px;padding-bottom:36px}.paper{margin-top:18px;padding:24px 24px 52px;line-height:1.42}.paper .red{bottom:12px}.q0 .tag{margin-bottom:14px}.go{margin-top:20px}.go p{margin-bottom:12px}.hero .me{grid-template-columns:minmax(0,1fr);gap:0}.hero .me .about{order:-1;padding:0 0 26px}
+.photo{max-width:360px;margin:0 auto;width:100%}
+.cta{padding-bottom:20px}
+.path{grid-template-columns:1fr}.path li+li:before{content:"↓";left:50%;top:-27px;transform:translateX(-50%);line-height:24px}.path button{flex-direction:row;text-align:left;padding:14px 16px;gap:12px}.path i{flex:none}.path b{font-size:16px;white-space:nowrap}.path span{flex:1}.path em{margin:0;padding:0;font-size:0}.path em:after{content:"›";font-size:22px}
+.six{grid-template-columns:1fr 1fr}.cases,.two{grid-template-columns:1fr}.cases img{height:auto}
+.steps{grid-template-columns:1fr}.steps div{padding-right:0}
+}
+@media(max-width:760px){.ex{padding:14px}.detail .q p{font-size:16px}.vs>div{padding:12px}.vs .m{font-size:.95em;letter-spacing:-.02em}.nt section{grid-template-columns:70px minmax(0,1fr);padding:12px 14px}.ratio b{padding:12px 14px}.ratio i{flex:1.35;padding:12px 4px}}
+@media(max-width:480px){.sv,.vs{grid-template-columns:minmax(0,1fr)}.sv svg{max-width:280px;margin:auto}}
+@media(max-width:760px){.detail .g{grid-template-columns:minmax(0,1fr);gap:26px}.detail{padding:22px 20px 4px}.bar{padding-left:20px}.pn{padding:18px 20px 24px}}
+@media(max-width:520px){.six{grid-template-columns:1fr}.w{padding:0 20px}}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+@media(prefers-reduced-motion:no-preference){.band span{animation:m 28s linear infinite}@keyframes m{to{transform:translateX(-50%)}}}
+</style></head><body>
+<nav><div class="w"><b>임대웅 수학</b><div class="l"><a href="#why">막히는 이유</a><a href="#records">실제 기록</a><a href="#flow">수업 방식</a></div></div></nav>
+<header class="hero"><div class="w top">
+<div class="q0"><span class="tag">임대웅 수학 · 분당 수내동 · 중고등 수학</span>
+<h1>이 풀이,<br>어디서<br><em>틀렸을까요?</em></h1></div>
+<figure class="paper" aria-label="예시 풀이. x제곱은 3x의 양변을 x로 나누어 x는 3이라고 답했습니다. 빨간펜 메모: x는 0은 어디 갔지?">
+<p>x² = 3x</p><p>양변을 x로 나누면</p><p class="ans">x = 3<svg viewBox="0 0 130 62" aria-hidden="true"><path pathLength="1" d="M70 6C20 4 4 22 10 38s42 22 76 18 40-22 30-36S80 6 52 10"/></svg></p><p class="red">x = 0은 어디 갔지?</p><figcaption>예시 풀이</figcaption></figure>
+<div class="go"><p><b>답이 아니라, <em>풀이</em>를 봅니다.</b></p><a class="btn" href="#why">왜 틀리는지 보기</a></div></div>
+<div class="w me"><div class="photo"><img src="images/profile.jpg" alt="수학교육 전문가 임대웅" onerror="this.remove()"><div class="ph"><b>W</b><span>선생님 사진이 들어갈 자리</span></div><div class="name">임대웅<small>수학교육 전문가</small></div></div>
+<div class="about"><p class="sub">틀린 이유는 정답지에 없습니다. 학생의 풀이를 한 줄씩 따라가며 막힌 지점을 찾고, 다시 풀어낼 때까지 함께합니다.</p>
+<ul class="cv"><li>서울대 바이오소재학과 졸업</li><li>대치·분당 10년 이상 내신/수능 지도</li></ul>
+<ul class="won"><li>2022년도 대학수학능력시험 수학영역 만점자 배출</li><li>서울대 공대 및 KAIST 합격생 배출</li><li>SKY, 의대 등 최상위권 대학 다수 지도</li></ul>
+<a class="yt" href="https://youtube.com/shorts/MiIdZ3htf04" target="_blank" rel="noopener"><i aria-hidden="true">▶</i><span><b>풀이 영상 보기</b>(a+b)²에서 2ab가 빠지는 이유, 그림 한 장이면 보여요</span></a></div></div></header>
+<div class="band" aria-hidden="true"><span>풀이를 봅니다 · 막힌 지점을 찾습니다 · 다시 풀게 합니다 · 풀이를 봅니다 · 막힌 지점을 찾습니다 · 다시 풀게 합니다 · </span><span>풀이를 봅니다 · 막힌 지점을 찾습니다 · 다시 풀게 합니다 · 풀이를 봅니다 · 막힌 지점을 찾습니다 · 다시 풀게 합니다 · </span></div>
+<main>
+<section class="s" id="why"><div class="w"><p class="k">열심히 하는데 왜 안 오를까</p><h2>수학이 막히는 이유는<br>대개 여섯 가지 중 하나입니다.</h2><p class="lead">같은 오답처럼 보여도 원인은 다릅니다. 원인에 따라 처방이 완전히 달라지기 때문에, 진도보다 먼저 막히는 지점부터 봅니다. 카드를 누르면 수업에서 어떻게 풀어가는지 볼 수 있습니다.</p>
+<div class="six">
+<button type="button" class="card" data-card="1" aria-haspopup="dialog"><i>1</i><strong>개념은 아는데 적용이 안 됩니다</strong><span>설명은 이해했지만 유형이 바뀌면 어떤 조건에서 쓰는지 구분하지 못합니다.</span><em>수업에서는 이렇게 풀어갑니다 →</em></button>
+<button type="button" class="card" data-card="2" aria-haspopup="dialog"><i>2</i><strong>알던 문제도 계산에서 틀립니다</strong><span>부호, 식의 변형, 조건 누락. 어느 단계에서 반복되는지 풀이를 따라가야 보입니다.</span><em>수업에서는 이렇게 풀어갑니다 →</em></button>
+<button type="button" class="card" data-card="3" aria-haspopup="dialog"><i>3</i><strong>조건을 놓치고 읽습니다</strong><span>주어진 것과 구할 것을 정리하지 않고 식부터 세워 길을 잃습니다.</span><em>수업에서는 이렇게 풀어갑니다 →</em></button>
+<button type="button" class="card" data-card="4" aria-haspopup="dialog"><i>4</i><strong>풀 수 있는데 시간이 부족합니다</strong><span>개념 회상, 유형 판단, 계산 중 어디에서 시간이 새는지 구분해야 합니다.</span><em>수업에서는 이렇게 풀어갑니다 →</em></button>
+<button type="button" class="card" data-card="5" aria-haspopup="dialog"><i>5</i><strong>복합 문제의 첫 단서를 못 찾습니다</strong><span>여러 개념이 겹친 문제에서 조건을 나누고 시작점을 찾는 연습이 필요합니다.</span><em>수업에서는 이렇게 풀어갑니다 →</em></button>
+<button type="button" class="card" data-card="6" aria-haspopup="dialog"><i>6</i><strong>틀린 문제를 그대로 둡니다</strong><span>정답만 확인하고 넘어가면 같은 오답이 반복됩니다. 다시 풀어야 내 것이 됩니다.</span><em>수업에서는 이렇게 풀어갑니다 →</em></button>
+</div></div></section>
+<section class="s dark" id="records"><div class="w"><p class="k">실제 수업 기록</p><h2>쓰면서 배우고,<br>쓴 것을 보고 고칩니다.</h2><p class="lead">실제 수업에서 남긴 기록입니다. 사진을 누르면 크게 볼 수 있습니다.</p>
+<div class="cases"><figure><button type="button" class="im" data-zoom aria-label="생각을 적는 오답노트 사진 크게 보기"><img src="images/form-note.jpg" alt="주어진 조건, 구할 것, 사용된 개념, 틀린 이유, 풀이 칸으로 나뉜 오답노트에 손으로 적은 풀이" loading="lazy"><span>크게 보기</span></button><figcaption><h3>생각을 적는 오답노트</h3><p>조건부터 틀린 이유까지 칸을 나눠, 어떤 생각으로 풀었는지 남깁니다.</p></figcaption></figure><figure><button type="button" class="im" data-zoom aria-label="직접 써 보는 개념테스트 사진 크게 보기"><img src="images/form-test.jpg" alt="삼차방정식과 사차방정식의 해법을 빈칸에 직접 쓴 개념테스트" loading="lazy"><span>크게 보기</span></button><figcaption><h3>직접 써 보는 개념테스트</h3><p>단원의 개념과 해법을 빈칸에 직접 써 보며, 아는 것과 모르는 것을 가려냅니다.</p></figcaption></figure></div></div></section>
+<section class="s" id="flow"><div class="w"><p class="k">수업 방식</p><h2>풀이를 점검하는 5단계.</h2><p class="lead">진도·교재·반복량은 학생의 수준과 목표에 따라 달라집니다. 점검의 순서는 같습니다.</p>
+<div class="steps"><div><b>조건 읽기</b><p>주어진 조건과 구할 것을 정확히 정리합니다.</p></div><div><b>개념 연결</b><p>필요한 개념과 적용 조건을 확인합니다.</p></div><div><b>오류 점검</b><p>개념·계산·해석 중 막힌 지점을 구분합니다.</p></div><div><b>핵심 정리</b><p>풀이의 핵심과 기억할 내용을 정리합니다.</p></div><div><b>유사 문제 적용</b><p>다른 문제에서도 스스로 적용하는지 봅니다.</p></div></div>
+<div class="demo"><h3 class="dh">첨삭은 이렇게 합니다</h3><p class="lead">수업 방식을 보여드리려고 새로 만든 예시 이미지입니다. 실제 학생의 풀이가 아닙니다.</p><div class="cases"><figure><button type="button" class="im" data-zoom aria-label="흩어진 풀이를 정리된 풀이로 예시 이미지 크게 보기"><img src="images/demo-before-after.jpg" alt="예시 이미지. 왼쪽은 식이 흩어져 있고 답이 7인 풀이, 오른쪽은 조건, 완전제곱식, 그래프, 최솟값 -3과 최댓값 6을 차례로 적어 답 3을 구한 풀이" loading="lazy" width="1800" height="1170"></button><figcaption><h3>흩어진 풀이를 정리된 풀이로</h3><p>꼭짓점을 놓쳐 7이라고 답한 풀이를, 조건부터 차례로 써서 바로잡습니다.</p></figcaption></figure><figure><button type="button" class="im" data-zoom aria-label="잘한 줄과 놓친 줄을 함께 표시 예시 이미지 크게 보기"><img src="images/demo-red-pen.jpg" alt="예시 이미지. 빨간펜을 쥔 손이 이차방정식 풀이에 “좋아요!”, “조건이 하나 더 있지?”, “양수 k → k>0”이라고 첨삭하는 장면" loading="lazy" width="1800" height="1170"></button><figcaption><h3>잘한 줄과 놓친 줄을 함께 표시</h3><p>답만 고치지 않습니다. 맞은 과정은 짚어 주고, 놓친 조건은 질문으로 다시 찾게 합니다.</p></figcaption></figure></div></div>
+<div class="two" style="margin-top:60px"><article><h3>내신 과정</h3><p>개념에서 시험 실전까지, 학교별 범위와 학생의 취약점을 반영합니다.</p><ul class="key"><li>개념 정리</li><li>학교별 분석</li><li>심화 문제</li><li>실전·오답</li></ul><details><summary>자세히 보기</summary><ul class="all"><li>개념 정리</li><li>유형 분석 및 정리</li><li>학교별·지역별 유형 분석 및 정리</li><li>부교재·학습지 분석 및 정리</li><li>유사 문제 정리</li><li>심화 문제 해결력 키우기</li><li>실전 시험 연습</li><li>오답 정리</li></ul></details></article><article><h3>수능 · 심화</h3><p>복합 개념과 조건을 분석하고, 풀이 전략을 선택하는 힘을 기릅니다.</p><ul class="key"><li>수준별 정리</li><li>기출 선별</li><li>심화 개념</li><li>등급 전략</li></ul><details><summary>자세히 보기</summary><ul class="all"><li>개인별·수준별 정리</li><li>수능 유형 정리</li><li>수능에 필요한 심화 개념 정리</li><li>수능 전체 연도 및 최근 5개년 선별 정리</li><li>등급 향상을 위한 최선의 전략과 문제 풀이 제공</li></ul></details></article></div></div></section>
+<section class="s" style="background:#e8eadd"><div class="w"><p class="k">학부모님께</p><h2>수업에서의 공부가<br>가정에서도 보이도록.</h2><p class="lead">진도보다 구체적인 학습 상태를 전합니다. 단계를 누르면 내용을 볼 수 있습니다.</p>
+<ol class="path"><li><button type="button" data-step aria-haspopup="dialog"><i>1</i><b>학습 내용</b><span>단원 · 개념 · 범위</span><em>자세히 →</em></button></li><li><button type="button" data-step aria-haspopup="dialog"><i>2</i><b>과제 수행</b><span>제출 · 미완료 · 보완</span><em>자세히 →</em></button></li><li><button type="button" data-step aria-haspopup="dialog"><i>3</i><b>교사 피드백</b><span>이해 · 습관 · 원인</span><em>자세히 →</em></button></li><li><button type="button" data-step aria-haspopup="dialog"><i>4</i><b>오답 점검</b><span>재풀이 · 유사 문제</span><em>자세히 →</em></button></li><li><button type="button" data-step aria-haspopup="dialog"><i>5</i><b>다음 계획</b><span>수업 목표 · 가정 안내</span><em>자세히 →</em></button></li></ol><p class="loop">↻ 다음 계획은 다시 다음 수업으로 이어집니다.</p><div class="send"><div><h3>이렇게 전합니다</h3><ol><li><b>수업에서 기록</b>오답노트·개념테스트에 막힌 지점을 남깁니다.</li><li><b>주 1회 정리</b>기록을 모아 문자·카카오톡으로 보내드립니다.</li><li><b>가정에서 확인</b>추가로 궁금한 내용은 전화 또는 톡으로 상담하고 있습니다.</li></ol></div>
+<figure class="msg"><button type="button" class="im" data-zoom aria-label="학생 수업 안내 메시지 예시 크게 보기"><img src="images/sample-report.jpg" width="720" height="1428" loading="lazy" alt="***학생 이번주 수업 안내 예시. 숙제평가: 150문항 중 150문항. 테스트: 경우의 수와 순열·조합 90점. 수업 내용: 경우의 수 유형 마무리와 행렬의 연산. 보완할 점: 순열과 조합 판단 속도. 다음 계획: 틀린 문항 다시 풀기와 행렬 곱셈 연습"><span>전체 보기</span></button><figcaption><h3>수업 안내 메시지 예시</h3>실제 안내 형식이며 이름과 수치는 바꿨습니다.</figcaption></figure></div></div></section>
+</main>
+<footer><div class="w">임대웅 수학 · 분당 수내동 · 중고등 수학<br>수학교육 전문가 임대웅의 개인 교육 브랜드입니다. 소속 학원 공식 홈페이지 및 신규 개원 학원 홈페이지가 아닙니다.<p class="ask">문의 <a data-tel data-phone-text href="#">010</a></p></div></footer>
+<dialog id="how" aria-labelledby="how-n"><div class="bar"><span id="how-n"></span><button type="button" id="how-x">닫기</button></div>
+<section class="detail" data-detail="1" hidden><h3>개념은 아는데 적용이 안 됩니다</h3><div class="g"><div><h4>같은 개념이 다른 말로 나옵니다</h4><p>개념을 몰라서가 아니라, 그 개념이 문제에서 어떤 말로 표현되는지 몰라 멈추는 경우가 많습니다.</p>
+<h4>표현을 개념으로 바꿔 읽습니다</h4><p>문제에는 “항등식”, “일대일함수”라고 바로 쓰여 있기보다 이렇게 표현될 때가 많습니다.</p>
+<dl class="tr"><dt>x에 대한 항등식</dt><dd>모든 x에 대하여 성립한다</dd><dd>어떠한 x에 대해서도 성립한다</dd><dt>일대일함수</dt><dd>x₁ ≠ x₂이면 f(x₁) ≠ f(x₂)이다</dd><dd>실수 전체에서 증가한다, 또는 감소한다</dd></dl><p>치역과 공역까지 같으면 일대일대응입니다.</p></div><div class="ex"><div class="q"><small>예시 문제</small><p><mark>모든 실수 x에 대하여</mark> <span class="m">(a − 2)x + (b + 3) = 0</span>이 성립할 때, <span class="m">a + b</span>의 값은?</p></div><ol class="st"><li><b>바꿔 읽기</b>“모든 실수 x에 대하여” = <em>x에 대한 항등식</em></li><li><b>개념 적용</b><span class="m">a − 2 = 0,  b + 3 = 0</span></li><li><b>답</b><span class="m">a = 2, b = −3</span>이므로 <span class="m">a + b = −1</span></li></ol><div class="q"><small>예시 문제</small><p><span class="m">x ≥ k</span>에서 정의된 함수 <span class="m">f(x) = x² − 4x + 1</span>이 <mark>x₁ ≠ x₂이면 f(x₁) ≠ f(x₂)</mark>를 만족할 때, k의 최솟값은?</p></div><div class="sv"><svg viewBox="0 0 240 180" role="img" aria-label="y=x²-4x+1의 그래프. 꼭짓점 x=2의 오른쪽만 굵게 표시"><path d="M10 100H230M40 172V8" class="ax"/><path d="M26.8,17.3 L28.2,24.6 L29.7,31.8 L31.1,38.8 L32.5,45.5 L34.0,52.1 L35.4,58.5 L36.8,64.8 L38.2,70.8 L39.7,76.7 L41.1,82.3 L42.5,87.8 L44.0,93.1 L45.4,98.2 L46.8,103.2 L48.2,107.9 L49.7,112.5 L51.1,116.8 L52.5,121.0 L54.0,125.0 L55.4,128.8 L56.8,132.4 L58.3,135.9 L59.7,139.1 L61.1,142.2 L62.5,145.1 L64.0,147.8 L65.4,150.3 L66.8,152.6 L68.3,154.8 L69.7,156.7 L71.1,158.5 L72.6,160.1 L74.0,161.4 L75.4,162.7 L76.8,163.7 L78.3,164.5 L79.7,165.2 L81.1,165.6 L82.6,165.9 L84.0,166.0" class="dim"/><path d="M84.0,166.0 L85.4,165.9 L86.9,165.6 L88.3,165.2 L89.7,164.5 L91.2,163.7 L92.6,162.7 L94.0,161.4 L95.4,160.1 L96.9,158.5 L98.3,156.7 L99.7,154.8 L101.2,152.6 L102.6,150.3 L104.0,147.8 L105.4,145.1 L106.9,142.2 L108.3,139.1 L109.7,135.9 L111.2,132.4 L112.6,128.8 L114.0,125.0 L115.5,121.0 L116.9,116.8 L118.3,112.5 L119.7,107.9 L121.2,103.2 L122.6,98.2 L124.0,93.1 L125.5,87.8 L126.9,82.3 L128.3,76.7 L129.8,70.8 L131.2,64.8 L132.6,58.5 L134.0,52.1 L135.5,45.5 L136.9,38.8 L138.3,31.8 L139.8,24.6 L141.2,17.3" class="hot"/><path d="M84 100V166" class="dash"/><circle cx="84" cy="166" r="5" class="dot"/><text x="80" y="92">2</text><text x="150" y="150" class="lb">x ≥ 2에서만</text><text x="150" y="168" class="lb">계속 증가</text></svg><p>표시한 말은 <em>일대일함수</em>라는 뜻입니다. 꼭짓점의 오른쪽만 남아야 하므로 k의 최솟값은 <b>2</b>입니다.</p></div></div></div></section>
+<section class="detail" data-detail="2" hidden><h3>알던 문제도 계산에서 틀립니다</h3><div class="g"><div><h4>계산이 돌아가는 경우</h4><p>더 짧고 효율적인 풀이를 보여주고, 학생이 자기 문제에 직접 적용해 보게 합니다.</p>
+<h4>풀이를 쓰지 않거나 글씨가 엉망인 경우</h4><p>원칙부터 잡습니다. 풀이를 제대로 쓰지 않은 문제는 제대로 푼 문제가 아닙니다.</p><div class="ratio"><b>풀이 80%</b><i>답 20%</i></div>
+<h4>정리될 때까지 교정합니다</h4><p>풀이가 어느 정도 정리될 때까지 연습하고, 나아질 때까지 계속 확인하고 고쳐 줍니다.</p></div><div class="ex"><div class="q"><small>예시 문제</small><p><span class="m">102² − 98²</span>을 계산하시오.</p></div><div class="vs"><div class="no"><b>돌아가는 계산</b><p><span class="m">102² = 10404</span></p><p><span class="m">98² = 9604</span></p><p><span class="m">10404 − 9604 = 800</span></p></div><div class="ok"><b>효율적인 계산</b><p><span class="m">(102 + 98)(102 − 98)</span></p><p><span class="m">= 200 × 4</span></p><p><span class="m">= 800</span></p></div></div><div class="q"><small>예시 문제</small><p><span class="m">2(x − 3) = 5x + 9</span>를 푸시오.</p></div><div class="vs"><div class="no"><b>고치기 전</b><p class="mess"><span>2x−6=5x+9</span><span>−3x</span><span>=15</span><span>x=−5</span><span>9+6</span></p></div><div class="ok"><b>고친 뒤</b><p><span class="m">2x − 6 = 5x + 9</span></p><p><span class="m">2x − 5x = 9 + 6</span></p><p><span class="m">−3x = 15</span></p><p><span class="m">x = −5</span></p></div></div><p class="cap">답은 같아도 고친 풀이는 어느 줄에서 틀렸는지 바로 찾을 수 있습니다.</p></div></div></section>
+<section class="detail" data-detail="3" hidden><h3>조건을 놓치고 읽습니다</h3><div class="g"><div><h4>조건이 몇 개인지부터 셉니다</h4><p>식을 세우기 전에, 이 문제가 몇 개의 조건으로 이루어졌는지 나눠 봅니다. 한 문장 안에 조건이 여러 개 숨어 있을 때가 많습니다.</p>
+<h4>놓친 조건은 반복해서 짚습니다</h4><p>“아직 쓰지 않은 조건이 뭐지?”를 계속 묻습니다. 자주 놓치는 조건은 스스로 챙길 때까지 되풀이해 강조하고 이야기해 줍니다.</p></div><div class="ex"><div class="q"><small>예시 문제</small><p>이차방정식 <span class="m">x² − 2kx + k + 6 = 0</span>이 <mark>서로 다른</mark> 두 <mark>양의</mark> 실근을 가질 때, 정수 k의 최솟값은?</p></div><p class="cap top">짧은 한 문장이지만 조건은 세 개입니다.</p><ol class="cond"><li><b>서로 다른 두 실근</b><span class="m">k² − k − 6 > 0</span><span>k &lt; −2 또는 k &gt; 3</span></li><li class="miss"><b>두 근의 합이 양수</b><span class="m">2k > 0</span><span>k &gt; 0</span><i>자주 놓치는 조건</i></li><li><b>두 근의 곱이 양수</b><span class="m">k + 6 > 0</span><span>k &gt; −6</span></li></ol><div class="vs"><div class="no"><b>합의 조건을 놓치면</b><p>k = −5</p><small>두 근이 모두 음수</small></div><div class="ok"><b>세 조건을 모두 쓰면</b><p>k &gt; 3</p><p>정수 k의 최솟값 4</p></div></div></div></div></section>
+<section class="detail" data-detail="4" hidden><h3>풀 수 있는데 시간이 부족합니다</h3><div class="g"><div><h4>시간도 연습합니다</h4><p>풀 줄 아는 문제를 시험장에서 못 푸는 일이 없도록, 시험 기간에는 타이머를 켜고 10분에 5문제씩 풉니다.</p>
+<h4>어디서 느려졌는지 찾습니다</h4><p>끝나면 문제별로 걸린 시간을 함께 봅니다. 오래 걸린 문제는 이유를 나눠 봅니다.</p><ol><li>개념을 떠올리는 데 오래 걸렸는지</li><li>어떤 유형인지 판단이 늦었는지</li><li>계산이 길어졌는지</li></ol></div><div class="ex"><div class="timer"><svg viewBox="0 0 200 200" role="img" aria-label="10분 타이머"><circle cx="100" cy="100" r="86" fill="none" stroke="#ffffff26" stroke-width="12"/><circle cx="100" cy="100" r="86" fill="none" stroke="#ff9a6c" stroke-width="12" stroke-dasharray="540.4" stroke-linecap="round" transform="rotate(-90 100 100)"/><text x="100" y="106">10:00</text><text x="100" y="134" class="s">5문제</text></svg></div><div class="log"><small>10분 연습 기록 예시</small><div><span>1번</span><i style="width:36%"></i><b>1:20</b></div><div><span>2번</span><i style="width:41%"></i><b>1:30</b></div><div class=slow><span>3번</span><i style="width:100%"></i><b>3:40</b></div><div><span>4번</span><i style="width:41%"></i><b>1:30</b></div><div><span>5번</span><i style="width:55%"></i><b>2:00</b></div><p>3번에서 3분 40초. 계산이 길었는지, 유형 판단이 늦었는지부터 확인합니다.</p></div></div></div></section>
+<section class="detail" data-detail="5" hidden><h3>복합 문제의 첫 단서를 못 찾습니다</h3><div class="g"><div><h4>조건을 분류합니다</h4><p>복합 문제는 조건이 여러 개 섞여 있어 어렵게 보입니다. 먼저 각 조건이 무엇을 알려주는지 나눕니다.</p>
+<h4>“어느 조건부터 볼까?”</h4><p>바로 알려주지 않고 어디서 시작할지 묻습니다. 그리고 왜 그 조건이 먼저인지 학생이 직접 설명하게 합니다.</p>
+<blockquote>“(가)부터요. f(1)과 f(5)가 같으면 축이 한가운데인 x = 3이라서, 식의 모양이 먼저 정해져요.”</blockquote><p class="cap">학생 설명의 예시입니다.</p></div><div class="ex"><div class="q"><small>예시 문제</small><p>이차함수 f(x)가 다음을 모두 만족할 때, f(4)의 값은?</p><p class="gn">(가) <span class="m">f(1) = f(5)</span><br>(나) f(x)의 최솟값은 −4이다.<br>(다) <span class="m">f(0) = 5</span></p></div><div class="sv"><svg viewBox="0 0 250 250" role="img" aria-label="축이 x=3이고 최솟값이 -4인 이차함수 그래프. 점 (1,0), (5,0), (0,5)를 지난다"><path d="M12 132H240M46 244V6" class="ax"/><path d="M118 14V244" class="dash"/><path d="M44.8,4.7 L48.5,26.5 L52.1,47.2 L55.8,66.7 L59.4,85.1 L63.1,102.4 L66.8,118.6 L70.4,133.7 L74.1,147.6 L77.7,160.5 L81.4,172.2 L85.1,182.8 L88.7,192.3 L92.4,200.7 L96.0,207.9 L99.7,214.0 L103.4,219.1 L107.0,223.0 L110.7,225.8 L114.3,227.4 L118.0,228.0 L121.7,227.4 L125.3,225.8 L129.0,223.0 L132.6,219.1 L136.3,214.0 L140.0,207.9 L143.6,200.7 L147.3,192.3 L150.9,182.8 L154.6,172.2 L158.3,160.5 L161.9,147.6 L165.6,133.7 L169.2,118.6 L172.9,102.4 L176.6,85.1 L180.2,66.7 L183.9,47.2 L187.5,26.5 L191.2,4.7" class="hot"/><circle cx="70" cy="132" r="5" class="dot"/><circle cx="166" cy="132" r="5" class="dot"/><circle cx="118" cy="228" r="5" class="dot"/><circle cx="46" cy="12" r="5" class="dot"/><text x="77" y="124">1</text><text x="150" y="124">5</text><text x="124" y="26">x = 3</text><text x="26" y="17">5</text><text x="128" y="238">−4</text></svg><ol class="st"><li><b>(가) 축</b><span class="m">x = 3</span></li><li><b>(나) 꼭짓점</b><span class="m">f(x) = a(x − 3)² − 4</span></li><li><b>(다) 벌어진 정도</b><span class="m">9a − 4 = 5,  a = 1</span></li><li><b>답</b><span class="m">f(4) = 1 − 4 = −3</span></li></ol></div></div></div></section>
+<section class="detail" data-detail="6" hidden><h3>틀린 문제를 그대로 둡니다</h3><div class="g"><div><h4>오답노트를 씁니다</h4><p>맞는 답을 옮겨 적는 것이 아니라, 왜 틀렸는지를 적습니다. 그리고 처음부터 다시 풉니다.</p>
+<h4>다음 시간에 반드시 확인합니다</h4><p>쓰는 데서 끝나지 않습니다. 오답노트의 문제를 다시 풀어 왔는지 다음 수업에서 숙제로 검사합니다.</p></div><div class="ex"><div class="q"><small>예시 문제</small><p>이차방정식 <span class="m">x² = 3x</span>를 푸시오.</p></div><div class="nt"><section class="no"><b>처음 풀이</b><p>양변을 x로 나누면 <span class="m">x = 3</span></p></section><section><b>틀린 이유</b><p>x가 0일 수도 있는데 x로 나눴다. 그래서 <span class="m">x = 0</span>이 사라졌다.</p></section><section class="ok"><b>다시 풀기</b><p><span class="m">x² − 3x = 0</span></p><p><span class="m">x(x − 3) = 0</span></p><p><span class="m">x = 0</span> 또는 <span class="m">x = 3</span></p></section><section class="chk"><b>다음 수업</b><p>풀이를 보지 않고 다시 풀어 왔는지 검사</p></section></div></div></div></section>
+<div class="pn"><button type="button" id="how-p">← 이전</button><button type="button" id="how-q">다음 →</button></div></dialog>
+<dialog id="home" aria-labelledby="home-n"><div class="bar"><span id="home-n"></span><button type="button" id="home-x">닫기</button></div><section class="detail hs" hidden><h3>학습 내용</h3><h4>이런 것을 봅니다</h4><ul><li>이번 수업의 단원과 핵심 개념</li><li>어디까지 진행했는지</li><li>어려워한 부분</li></ul><h4>전달 예시</h4><blockquote>“이차함수의 최대·최소를 배웠고, 범위가 있는 문제를 처음 다뤘습니다.”</blockquote></section><section class="detail hs" hidden><h3>과제 수행</h3><h4>이런 것을 봅니다</h4><ul><li>과제를 냈는지, 어디까지 풀었는지</li><li>풀이 과정을 썼는지</li><li>못 끝낸 과제를 언제 채울지</li></ul><h4>전달 예시</h4><blockquote>“10문제 중 8문제를 풀었습니다. 남은 2문제는 다음 수업 전까지 다시 풀어 옵니다.”</blockquote></section><section class="detail hs" hidden><h3>교사 피드백</h3><h4>이런 것을 봅니다</h4><ul><li>개념을 어느 정도 이해했는지</li><li>계산과 풀이를 쓰는 습관</li><li>틀린 이유가 개념·계산·해석 중 무엇인지</li></ul><h4>전달 예시</h4><blockquote>“개념은 이해했지만 범위 조건을 빠뜨립니다. 풀기 전에 조건부터 적게 하고 있습니다.”</blockquote></section><section class="detail hs" hidden><h3>오답 점검</h3><h4>이런 것을 봅니다</h4><ul><li>틀린 문제를 혼자 다시 풀었는지</li><li>비슷한 문제에도 적용하는지</li><li>아직 남은 약점</li></ul><h4>전달 예시</h4><blockquote>“지난 오답 3문제 중 2문제를 스스로 해결했습니다. 1문제는 한 번 더 봅니다.”</blockquote></section><section class="detail hs" hidden><h3>다음 계획</h3><h4>이런 것을 봅니다</h4><ul><li>다음 수업의 목표</li><li>집에서 할 일</li><li>가정에서 확인해 주시면 좋은 것</li></ul><h4>전달 예시</h4><blockquote>“다음 시간에는 그래프를 그려 범위를 확인합니다. 집에서는 오답 1문제만 다시 풀면 됩니다.”</blockquote></section><div class="pn"><button type="button" id="home-p">← 이전</button><button type="button" id="home-q">다음 →</button></div></dialog>
+<dialog id="zoom" aria-label="사진 크게 보기"><div class="bar"><span></span><button type="button">닫기</button></div><img alt=""></dialog>
+<script>{
+/* 여기만 고치면 됩니다: 전화번호 */
+const PHONE='010-3334-8796';
+const d=PHONE.replace(/[^0-9+]/g,'');
+document.querySelectorAll('[data-tel]').forEach(a=>a.href='tel:'+d);
+document.querySelectorAll('[data-phone-text]').forEach(a=>a.textContent=PHONE);
+const zoom=document.getElementById('zoom'),big=zoom.querySelector('img');
+document.querySelectorAll('[data-zoom]').forEach(b=>b.addEventListener('click',()=>{const m=b.querySelector('img');big.src=m.src;big.alt=m.alt;zoom.classList.remove('big');zoom.querySelector('span').textContent=b.parentNode.querySelector('h3').textContent+' · 누르면 확대';zoom.showModal();zoom.scrollTop=0;}));
+big.addEventListener('click',e=>{const r=big.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+if(zoom.classList.toggle('big')){zoom.scrollLeft=x*big.offsetWidth-zoom.clientWidth/2;zoom.scrollTop=big.offsetTop+y*big.offsetHeight-zoom.clientHeight/2;}else{zoom.scrollLeft=0;zoom.scrollTop=0;}});
+zoom.querySelector('button').addEventListener('click',()=>zoom.close());
+zoom.addEventListener('click',e=>{if(e.target===zoom)zoom.close();});
+const how=document.getElementById('how'),details=[...how.querySelectorAll('.detail')];let at=0;
+function show(i){at=(i+details.length)%details.length;details.forEach((d,k)=>d.hidden=k!==at);document.getElementById('how-n').textContent='수업에서는 이렇게 · '+(at+1)+' / '+details.length;how.scrollTop=0;}
+document.querySelectorAll('[data-card]').forEach((c,i)=>c.addEventListener('click',()=>{show(i);how.showModal();how.scrollTop=0;}));
+document.getElementById('how-x').addEventListener('click',()=>how.close());
+document.getElementById('how-p').addEventListener('click',()=>show(at-1));
+document.getElementById('how-q').addEventListener('click',()=>show(at+1));
+how.addEventListener('click',e=>{if(e.target===how)how.close();});
+const home=document.getElementById('home'),hs=[...home.querySelectorAll('.hs')];let hat=0;
+function step(i){hat=(i+hs.length)%hs.length;hs.forEach((d,k)=>d.hidden=k!==hat);document.getElementById('home-n').textContent='학부모님께 · '+(hat+1)+' / '+hs.length;home.scrollTop=0;}
+document.querySelectorAll('[data-step]').forEach((c,i)=>c.addEventListener('click',()=>{step(i);home.showModal();}));
+document.getElementById('home-x').addEventListener('click',()=>home.close());
+document.getElementById('home-p').addEventListener('click',()=>step(hat-1));
+document.getElementById('home-q').addEventListener('click',()=>step(hat+1));
+home.addEventListener('click',e=>{if(e.target===home)home.close();});
+}</script>
+</body></html>
