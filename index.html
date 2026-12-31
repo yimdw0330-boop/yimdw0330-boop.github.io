@@ -200,7 +200,7 @@ html:has(dialog[open]){overflow:hidden}
 .posts a{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:20px;align-items:center;min-height:72px;padding:18px 4px;border-bottom:1px solid #d9d2c0}
 .posts time{font-size:15px;color:#566e6a}.posts b{font-size:20px;line-height:1.45;letter-spacing:-.03em}.posts i{font-style:normal;font-weight:700;color:#a8492b}
 .posts a:hover b{color:#a8492b}
-.blog .btn{margin-top:34px}
+.blog .go2{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
 @media(max-width:520px){.posts a{grid-template-columns:minmax(0,1fr) auto;gap:2px 14px}.posts time{grid-column:1/-1;font-size:14px}.posts b{font-size:18px}}
 footer{background:var(--deep);color:#a9c0b7;padding:34px 0 40px;font-size:13px}
 @media(max-width:860px){
@@ -251,10 +251,10 @@ nav .l a:not(.btn){display:none}
 <section class="s" style="background:#e8eadd"><div class="w"><p class="k">학부모님께</p><h2>수업에서의 공부가<br>가정에서도 보이도록.</h2><p class="lead">진도보다 구체적인 학습 상태를 전합니다. 단계를 누르면 내용을 볼 수 있습니다.</p>
 <ol class="path"><li><button type="button" data-step aria-haspopup="dialog"><i>1</i><b>학습 내용</b><span>단원 · 개념 · 범위</span><em>자세히 →</em></button></li><li><button type="button" data-step aria-haspopup="dialog"><i>2</i><b>과제 수행</b><span>제출 · 미완료 · 보완</span><em>자세히 →</em></button></li><li><button type="button" data-step aria-haspopup="dialog"><i>3</i><b>교사 피드백</b><span>이해 · 습관 · 원인</span><em>자세히 →</em></button></li><li><button type="button" data-step aria-haspopup="dialog"><i>4</i><b>오답 점검</b><span>재풀이 · 유사 문제</span><em>자세히 →</em></button></li><li><button type="button" data-step aria-haspopup="dialog"><i>5</i><b>다음 계획</b><span>수업 목표 · 가정 안내</span><em>자세히 →</em></button></li></ol><p class="loop">↻ 다음 계획은 다시 다음 수업으로 이어집니다.</p><div class="send"><div><h3>이렇게 전합니다</h3><ol><li><b>수업에서 기록</b>오답노트·개념테스트에 막힌 지점을 남깁니다.</li><li><b>주 1회 정리</b>기록을 모아 문자·카카오톡으로 보내드립니다.</li><li><b>가정에서 확인</b>추가로 궁금한 내용은 전화 또는 톡으로 상담하고 있습니다.</li></ol></div>
 <figure class="msg"><button type="button" class="im" data-zoom aria-label="학생 수업 안내 메시지 예시 크게 보기"><img src="images/sample-report.jpg" width="720" height="1428" loading="lazy" alt="***학생 이번주 수업 안내 예시. 숙제평가: 150문항 중 150문항. 테스트: 경우의 수와 순열·조합 90점. 수업 내용: 경우의 수 유형 마무리와 행렬의 연산. 보완할 점: 순열과 조합 판단 속도. 다음 계획: 틀린 문항 다시 풀기와 행렬 곱셈 연습"><span>전체 보기</span></button><figcaption><h3>수업 안내 메시지 예시</h3>실제 안내 형식이며 이름과 수치는 바꿨습니다.</figcaption></figure></div></div></section>
-<section class="s blog" id="blog"><div class="w"><p class="k">블로그</p><h2>자주 틀리는 문제,<br>글로도 풀어 둡니다.</h2><p class="lead">학생들이 자주 막히는 개념과 풀이를 네이버 블로그에 정리합니다.</p>
+<section class="s blog" id="blog"><div class="w"><p class="k">블로그 · 유튜브</p><h2>자주 틀리는 문제,<br>글과 영상으로 풀어 둡니다.</h2><p class="lead">학생들이 자주 막히는 개념과 풀이를 네이버 블로그와 유튜브 쇼츠에 정리합니다.</p>
 <!-- posts:start (발행된 글만, 최신 글이 위) -->
 <!-- posts:end -->
-<a class="btn" href="https://blog.naver.com/qpemfh01" target="_blank" rel="noopener">네이버 블로그 보기</a></div></section>
+<div class="go2"><a class="btn" href="https://blog.naver.com/qpemfh01" target="_blank" rel="noopener">네이버 블로그 보기</a><a class="btn o" href="https://www.youtube.com/channel/UCpqkoFNFlr3cRwNhM3twSBg" target="_blank" rel="noopener">유튜브 채널 보기</a></div></div></section>
 </main>
 <footer><div class="w">임대웅 수학 · 분당 수내동 · 중고등 수학<br>수학교육 전문가 임대웅의 개인 교육 브랜드입니다. 소속 학원 공식 홈페이지 및 신규 개원 학원 홈페이지가 아닙니다.<p class="ask">문의 <a data-tel data-phone-text href="#">010</a></p></div></footer>
 <dialog id="how" aria-labelledby="how-n"><div class="bar"><span id="how-n"></span><button type="button" id="how-x">닫기</button></div>
